@@ -3,7 +3,7 @@
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:EC407A,50:F48FB1,100:FCE4EC&height=210&section=header&text=Samruddhi%20Gatkal&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20ML%20Student%20%7C%20Aspiring%20Developer&descSize=16&descAlignY=60"
+    src="https://capsule-render.vercel.app/api?type=waving&color=F48FB1&height=200&section=header&text=Samruddhi%20Gatkal&fontSize=45&fontColor=FFFFFF"
     width="100%"
     alt="Samruddhi Gatkal"
   />
