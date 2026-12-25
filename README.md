@@ -93,26 +93,19 @@ I'm using GitHub as a place to document my progress and grow as a developer.
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=samruddhigatkal&show_icons=true&theme=default&hide_border=true&title_color=EC407A&icon_color=F48FB1&text_color=555555&bg_color=FFFFFF"
+    src="https://github-stats-extended.vercel.app/api?username=samruddhigatkal&show_icons=true&hide_border=true&title_color=EC407A&icon_color=F48FB1&text_color=555555&bg_color=FFFFFF"
     height="165"
-    alt="GitHub statistics"
+    alt="GitHub Statistics"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=samruddhigatkal&layout=compact&theme=default&hide_border=true&title_color=EC407A&text_color=555555&bg_color=FFFFFF"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=samruddhigatkal&layout=compact&hide_border=true&title_color=EC407A&text_color=555555&bg_color=FFFFFF"
     height="165"
-    alt="Top programming languages"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=samruddhigatkal&theme=default&hide_border=true&ring=EC407A&fire=F48FB1&currStreakLabel=EC407A&sideLabels=EC407A&background=FFFFFF"
-    height="165"
-    alt="GitHub contribution streak"
+    alt="Top Languages"
   />
 </p>
 
